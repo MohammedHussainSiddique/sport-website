@@ -1,0 +1,384 @@
+/* styles.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: white;
+}
+
+.header {
+  background-color: #1c1c1e;
+  padding: 20px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #00bfff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #00bfff;
+}
+/* HERO SECTION */
+.hero {
+  background: url('https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: white;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75); /* Dark overlay for readability */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #00bfff;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.primary-btn {
+  background-color: #00bfff;
+  color: #000;
+}
+
+.primary-btn:hover {
+  background-color: #009acd;
+}
+
+.secondary-btn {
+  background-color: transparent;
+  border: 2px solid #00bfff;
+  color: #00bfff;
+}
+
+.secondary-btn:hover {
+  background-color: #00bfff;
+  color: #000;
+}
+/* SCORE TICKER SECTION */
+.score-ticker {
+  background-color: #1e1e1e;
+  padding: 15px 0;
+  overflow: hidden;
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+.ticker-container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.ticker {
+  display: flex;
+  width: max-content;
+  animation: scrollTicker 40s linear infinite;
+  gap: 40px;
+}
+
+.score-card {
+  white-space: nowrap;
+  color: #ffffff;
+  background-color: #2c2c2e;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  border: 1px solid #444;
+  box-shadow: 0 0 5px rgba(0, 191, 255, 0.2);
+}
+
+@keyframes scrollTicker {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+/* TOP MATCHES SECTION */
+.top-matches {
+  background-color: #121212;
+  padding: 60px 20px;
+  color: white;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 2rem;
+  color: #00bfff;
+  text-transform: uppercase;
+}
+
+.matches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.match-card {
+  background-color: #1f1f1f;
+  padding: 25px 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 191, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.match-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(0, 191, 255, 0.3);
+}
+
+.match-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.match-time {
+  color: #bbbbbb;
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.match-status {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.match-status.live {
+  color: #00ff99;
+}
+
+.match-status.upcoming {
+  color: #ffcc00;
+}
+
+.match-btn {
+  background-color: #00bfff;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.match-btn:hover {
+  background-color: #009acd;
+}
+<section class="news-section">
+  <div class="news-title">
+    <h2>📣 Latest News & Highlights</h2>
+  </div>
+  <div class="news-grid">
+    <div class="news-card">
+      <img src="https://source.unsplash.com/400x250/?football" alt="News 1">
+      <div class="news-content">
+        <h3>Messi's Stunning Goal Leads Inter Miami to Victory</h3>
+        <p>Watch the highlight of Messi’s top-corner goal that secured the win in extra time.</p>
+        <a href="#" class="news-btn">Watch Highlight</a>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <img src="https://source.unsplash.com/400x250/?cricket" alt="News 2">
+      <div class="news-content">
+        <h3>India Beats Australia in Final Over Thriller</h3>
+        <p>Rohit Sharma shines as India takes home the series trophy in a nail-biting finish.</p>
+        <a href="#" class="news-btn">Read More</a>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <img src="https://source.unsplash.com/400x250/?basketball" alt="News 3">
+      <div class="news-content">
+        <h3>NBA Playoffs: Lakers vs Bulls Recap</h3>
+        <p>Game recap and key moments from the high-pressure playoff clash between top rivals.</p>
+        <a href="#" class="news-btn">Watch Recap</a>
+      </div>
+    </div>
+  </div>
+</section>
+/* SPORTS CATEGORIES / FILTER SECTION */
+.sports-filter {
+  background-color: #141414;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.filter-title h2 {
+  font-size: 2rem;
+  color: #00bfff;
+  margin-bottom: 30px;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.filter-btn {
+  background-color: #1f1f1f;
+  border: 2px solid #00bfff;
+  color: #00bfff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: #00bfff;
+  color: #000;
+}
+/* FOOTER SECTION */
+.site-footer {
+  background-color: #111;
+  color: #ccc;
+  padding: 50px 20px 20px;
+  font-size: 0.95rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto 30px;
+}
+
+.footer-brand h2 {
+  color: #00bfff;
+  margin-bottom: 10px;
+}
+
+.footer-brand p {
+  max-width: 300px;
+  color: #999;
+}
+
+.footer-links h3,
+.footer-social h3 {
+  color: #00bfff;
+  margin-bottom: 15px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #00bfff;
+}
+
+.footer-social .social-icons a {
+  color: #ccc;
+  margin-right: 15px;
+  font-size: 1.4rem;
+  transition: color 0.3s;
+}
+
+.footer-social .social-icons a:hover {
+  color: #00bfff;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  color: #777;
+}

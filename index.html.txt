@@ -1,0 +1,161 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Live Sports Scores</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">🏆 LiveScoreNow</div>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Live Scores</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Leagues</a></li>
+          <li><a href="#">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</body>
+</html>
+<section class="hero">
+  <div class="hero-content">
+    <h1>Real-Time Sports Scores & Updates</h1>
+    <p>Follow live matches, breaking news, and updates from your favorite sports around the world.</p>
+    <div class="hero-buttons">
+      <a href="#live-scores" class="btn primary-btn">View Live Scores</a>
+      <a href="#download-app" class="btn secondary-btn">Download App</a>
+    </div>
+  </div>
+</section>
+<section class="score-ticker">
+  <div class="ticker-container">
+    <div class="ticker">
+      <div class="score-card">⚽ Barcelona 2 - 1 Real Madrid (FT)</div>
+      <div class="score-card">🏏 India 198/4 vs Australia 196 (India won)</div>
+      <div class="score-card">🏀 Lakers 110 - 106 Bulls (Q4)</div>
+      <div class="score-card">🎾 Nadal vs Djokovic (Live: Set 2)</div>
+      <div class="score-card">⚽ Chelsea 0 - 0 Liverpool (HT)</div>
+      <div class="score-card">🏏 Pakistan 154/3 vs England 152 (Overs: 17.4)</div>
+      <!-- Duplicate entries for seamless scroll -->
+      <div class="score-card">⚽ Barcelona 2 - 1 Real Madrid (FT)</div>
+      <div class="score-card">🏏 India 198/4 vs Australia 196 (India won)</div>
+    </div>
+  </div>
+</section>
+<section class="top-matches">
+  <div class="section-title">
+    <h2>🔥 Top Matches Today</h2>
+  </div>
+  <div class="matches-grid">
+    <div class="match-card">
+      <h3>Barcelona vs Real Madrid</h3>
+      <p class="match-time">Time: 7:30 PM IST</p>
+      <p class="match-status live">Live • 55'</p>
+      <button class="match-btn">View Details</button>
+    </div>
+
+    <div class="match-card">
+      <h3>India vs Australia</h3>
+      <p class="match-time">Time: 2:00 PM IST</p>
+      <p class="match-status upcoming">Upcoming</p>
+      <button class="match-btn">Match Preview</button>
+    </div>
+
+    <div class="match-card">
+      <h3>Lakers vs Bulls</h3>
+      <p class="match-time">Time: 10:30 PM EST</p>
+      <p class="match-status">Final • 110-106</p>
+      <button class="match-btn">Highlights</button>
+    </div>
+  </div>
+</section>
+<section class="news-section">
+  <div class="news-title">
+    <h2>📣 Latest News & Highlights</h2>
+  </div>
+  <div class="news-grid">
+    <div class="news-card">
+      <img src="https://source.unsplash.com/400x250/?football" alt="News 1">
+      <div class="news-content">
+        <h3>Messi's Stunning Goal Leads Inter Miami to Victory</h3>
+        <p>Watch the highlight of Messi’s top-corner goal that secured the win in extra time.</p>
+        <a href="#" class="news-btn">Watch Highlight</a>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <img src="https://source.unsplash.com/400x250/?cricket" alt="News 2">
+      <div class="news-content">
+        <h3>India Beats Australia in Final Over Thriller</h3>
+        <p>Rohit Sharma shines as India takes home the series trophy in a nail-biting finish.</p>
+        <a href="#" class="news-btn">Read More</a>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <img src="https://source.unsplash.com/400x250/?basketball" alt="News 3">
+      <div class="news-content">
+        <h3>NBA Playoffs: Lakers vs Bulls Recap</h3>
+        <p>Game recap and key moments from the high-pressure playoff clash between top rivals.</p>
+        <a href="#" class="news-btn">Watch Recap</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sports-filter">
+  <div class="filter-title">
+    <h2>🏅 Choose Your Sport</h2>
+  </div>
+  <div class="filter-buttons">
+    <button class="filter-btn active">All</button>
+    <button class="filter-btn">⚽ Football</button>
+    <button class="filter-btn">🏏 Cricket</button>
+    <button class="filter-btn">🏀 Basketball</button>
+    <button class="filter-btn">🎾 Tennis</button>
+    <button class="filter-btn">🏐 Volleyball</button>
+    <button class="filter-btn">🏎️ Formula 1</button>
+    <button class="filter-btn">🎮 eSports</button>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2>🏆 LiveScoreNow</h2>
+      <p>Your go-to destination for live sports scores, updates, and highlights.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Live Scores</a></li>
+        <li><a href="#">Top Matches</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Download App</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-telegram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 LiveScoreNow. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome CDN for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
